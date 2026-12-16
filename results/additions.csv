@@ -1,0 +1,10 @@
+new,compared_to,auc_old,auc_new,auc_wins,f1_old,f1_new,f1_wins
+RF + selection,RF (phase 1),0.685,0.672,5/15,0.366,0.411,9/15
+GB + selection,GB (phase 1),0.685,0.678,8/15,0.489,0.511,10/15
+Bayes net (25 graphs),Naive Bayes,0.675,0.727,13/15,0.508,0.503,9/15
+Bayes net (25 graphs),Bayes net (1 graph),0.649,0.727,15/15,0.485,0.503,9/15
+Bayes net (25 graphs),GB (phase 1),0.685,0.727,12/15,0.489,0.503,10/15
+Stacking (RF + GB + Bayes net),RF (phase 1),0.685,0.716,13/15,0.366,0.503,15/15
+Stacking (RF + GB + Bayes net),GB (phase 1),0.685,0.716,13/15,0.489,0.503,10/15
+Transformer + grade head,Transformer,0.668,0.694,11/15,0.497,0.5,8/15
+Transformer + grade head,GB (phase 1),0.685,0.694,7/15,0.489,0.5,9/15
